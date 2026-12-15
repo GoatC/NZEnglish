@@ -1,0 +1,40 @@
+# Fish 紐西蘭生活英語：每週預習＋作業網頁
+
+## 這是什麼
+Hugo 每週六替 Fish 上 2 小時「紐西蘭生活英語」（Fish 2027/2/12 出發去坎特伯雷大學）。這個網站是 Fish **下週課程的預習兼作業**。每週日，Claude 會產出一份新的課程 JSON；這個 repo 只負責把 JSON 顯示成網頁。
+
+## 技術
+- GitHub Pages 靜態網站，公開。純 HTML + CSS + 原生 JS，不要 build 步驟、不要框架、不要後端。
+- 手機優先（Fish 主要用手機）。介面中英雙語。
+- 資料放在 `data/lessons/lesson-YYYY-MM-DD.json`，另有 `data/index.json` 列出所有課程：
+  `[{"lesson":1,"date":"2026-12-12","title_en":"...","title_zh":"...","file":"lessons/lesson-2026-12-12.json"}]`
+- 新增一週 = 加一個 JSON 檔 + 在 index.json 加一行，不用改程式。
+
+## 頁面
+1. **首頁**：依日期列出每堂課（日期＋第幾堂＋中英主題），新的在上。點進去是該堂的學習總覽。
+2. **單堂總覽頁**（`lesson.html?date=YYYY-MM-DD`），分三區：
+   - **① RNZ 新聞**：標題、連結（新分頁開）、中文摘要、5 題四選一。點選後即時顯示對錯和 explanation_zh，最後顯示得分。
+   - **② 情境預想**：每個情境一張卡：中文情境、目標、think_about 提問（讓 Fish 自己先想）、useful_phrases（預設收起，點開才看）。這區不是作答，是讓 Fish 上課前先想像，上課時老師會現場隨機問。
+   - **③ 單字表＋填空**：單字表（word – definition_en；中文：zh、zh_note，加例句）；15 題三選一情境填空，句中 ___ 處，選完即時顯示對錯和解釋，最後顯示得分，可「重做錯題」。
+3. 作答紀錄用 localStorage 存在 Fish 的手機（依 date 分開），不需要登入。
+
+## JSON 格式（固定，每週一樣）
+```
+{
+  "lesson": 1,
+  "date": "2026-12-12",
+  "title_en": "...", "title_zh": "...",
+  "news": {
+    "source": "RNZ", "type": "article | video", "title": "...", "url": "...", "published": "YYYY-MM-DD",
+    "summary_zh": "...",
+    "questions": [ {"q_en":"...","q_zh":"...","options":["..","..","..",".."],"answer":"...","explanation_zh":"..."} ]   // 5 題
+  },
+  "scenarios": [ {"title_en":"...","title_zh":"...","setting_zh":"...","goal_zh":"...","think_about":["..."],"useful_phrases":["..."]} ],
+  "vocab": [ {"word":"...","definition_en":"...","zh":"...","zh_note":"...","example":"..."} ],               // 約 15 個
+  "exercises": [ {"scenario_en":"...","scenario_zh":"...","sentence":"含 ___ 的句子","options":["..","..",".."],"answer":"...","explanation_zh":"..."} ]  // 15 題
+}
+```
+news.type 是 video 時（RNZ 的 YouTube），用 iframe 嵌入影片；article 時顯示連結按鈕。
+
+## 第一個任務
+第 1 堂資料已在 `data/lessons/lesson-2026-12-12.json`，`data/index.json` 已列好。用它做出完整可用的網站當範本，啟用 GitHub Pages（main branch 根目錄），回報網址給 Hugo。

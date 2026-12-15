@@ -1,0 +1,60 @@
+{
+ "lesson": 1,
+ "date": "2026-12-12",
+ "title_en": "Diagnostic, repair phrases & arriving in NZ",
+ "title_zh": "程度診斷、救急溝通、機場入境",
+ "news": {
+  "source": "RNZ",
+  "type": "article",
+  "title": "Student refused entry after failing to declare food",
+  "url": "https://www.rnz.co.nz/news/all/136935/student-refused-entry-after-failing-to-declare-food",
+  "published": "2013-06-05",
+  "summary_zh": "一位持兩年學生簽證的國際學生在奧克蘭機場說自己沒帶檢疫風險物品，但行李 X 光查到未申報的牛肉、鴨肉、魚和雞肉，最後被拒絕入境。",
+  "questions": [
+   {"q_en": "Why was the student refused entry into New Zealand?", "q_zh": "這位學生為什麼被拒絕入境？", "options": ["He had the wrong visa", "He did not declare meat and fish", "He missed his flight", "He refused the X-ray"], "answer": "He did not declare meat and fish", "explanation_zh": "第一段就說 refused entry … for failing to declare meat and fish。"},
+   {"q_en": "What did the student tell the quarantine officer?", "q_zh": "學生跟檢疫人員說了什麼？", "options": ["That he had some fish", "That he wanted to throw the food away", "That he had no goods that pose a biosecurity risk", "That he did not understand the question"], "answer": "That he had no goods that pose a biosecurity risk", "explanation_zh": "他說自己沒有 goods that pose a biosecurity risk，但其實有。"},
+   {"q_en": "How did officers find the food?", "q_zh": "檢疫人員怎麼發現那些食物？", "options": ["A dog found it", "A baggage X-ray showed it", "He told them later", "Another passenger reported him"], "answer": "A baggage X-ray showed it", "explanation_zh": "a baggage X-ray showed otherwise：行李 X 光顯示不是他說的那樣。"},
+   {"q_en": "Why didn't he declare the meat, according to MPI?", "q_zh": "根據 MPI，他為什麼不申報肉？", "options": ["He forgot it was in his bag", "He didn't want the product seized", "He thought meat was allowed", "He couldn't read the form"], "answer": "He didn't want the product seized", "explanation_zh": "he didn't want the product seized：他不想東西被沒收。seize = 沒收。"},
+   {"q_en": "What is the main lesson for an international student arriving in NZ?", "q_zh": "對剛到紐西蘭的國際學生，這則新聞最重要的提醒是什麼？", "options": ["Never bring any food at all", "Declare food even if it might be taken away", "Only fly into Auckland", "Tell officers you have a study visa"], "answer": "Declare food even if it might be taken away", "explanation_zh": "申報後最多被沒收或丟掉；不申報可能被罰款，甚至像這位學生一樣被拒絕入境。"}
+  ]
+ },
+ "scenarios": [
+  {"title_en": "Biosecurity officer", "title_zh": "情境 1：檢疫人員", "setting_zh": "你剛到基督城機場，行李裡有泡麵和一包肉鬆。", "goal_zh": "主動申報食物，說清楚是什麼，問需不需要丟掉。", "think_about": ["How would you say 肉鬆 if you don't know the word? (It's a kind of…)", "What might the officer ask after you say 'noodles'?", "What will you say if you don't understand the question?"], "useful_phrases": ["I have some food to declare.", "It's instant noodles and some dried meat.", "Do I need to throw it away?"]},
+  {"title_en": "Hall reception", "title_zh": "情境 2：宿舍櫃台", "setting_zh": "你到宿舍櫃台報到，還想知道洗衣房在哪、Wi-Fi 怎麼連。", "goal_zh": "完成報到，問到洗衣房和 Wi-Fi，聽懂櫃台交代的事。", "think_about": ["What information will reception ask you for?", "How do you ask where the laundry is?", "What could reception tell you that you need to remember?"], "useful_phrases": ["Hi, I'm checking in today.", "Where's the laundry, please?", "How do I connect to the Wi-Fi?"]},
+  {"title_en": "Small talk with a Kiwi flatmate", "title_zh": "情境 3：和紐西蘭室友閒聊", "setting_zh": "在共用廚房遇到一位紐西蘭室友，跟他聊天。", "goal_zh": "介紹自己，接住對方的問題，也回問一個問題。", "think_about": ["How would you introduce yourself in two sentences?", "What question can you ask back?", "What would you say if they invite you somewhere?"], "useful_phrases": ["I'm from Taiwan. I'm studying International Business.", "It's my first time in Christchurch.", "Sorry, what does … mean?"]}
+ ],
+ "vocab": [
+  {"word": "declare", "definition_en": "to tell officials about items you are carrying", "zh": "申報", "zh_note": "主動告訴海關或檢疫人員你帶了什麼。", "example": "I have some food to declare."},
+  {"word": "biosecurity", "definition_en": "rules that stop pests and diseases from entering a country", "zh": "生物安全檢疫", "zh_note": "防止外來病蟲害入境的檢查，紐西蘭查得很嚴。", "example": "Biosecurity is very strict in New Zealand."},
+  {"word": "dispose of", "definition_en": "to throw something away", "zh": "丟棄", "zh_note": "不想被檢查的食物，可以丟進入境大廳的檢疫垃圾桶。", "example": "You can dispose of fruit in the bins before the check."},
+  {"word": "carousel", "definition_en": "the moving belt where you collect your bags", "zh": "行李轉盤", "zh_note": "下飛機後去領行李的地方。", "example": "My bag came out on carousel 3."},
+  {"word": "quarantine officer", "definition_en": "an official who checks items that could carry pests or diseases", "zh": "檢疫人員", "zh_note": "在機場問你帶了什麼食物的人。", "example": "The quarantine officer asked about my bag."},
+  {"word": "traveller declaration", "definition_en": "the form you fill in before arriving in New Zealand", "zh": "入境申報表（NZTD）", "zh_note": "入境前要填好，食物一定要勾申報。", "example": "Have you filled in your traveller declaration?"},
+  {"word": "seize", "definition_en": "to take something away officially", "zh": "沒收", "zh_note": "官方把東西拿走，不還給你。", "example": "They may seize meat products at the border."},
+  {"word": "X-ray", "definition_en": "a machine that sees inside bags", "zh": "X 光檢查", "zh_note": "行李會過 X 光，藏東西會被看到。", "example": "Can you pop your bag on the belt for the X-ray?"},
+  {"word": "instant fine", "definition_en": "money you must pay on the spot for breaking a rule", "zh": "當場罰款", "zh_note": "沒申報的違規物品可能被罰 400 紐幣。", "example": "Undeclared fruit can mean a $400 instant fine."},
+  {"word": "key card", "definition_en": "a plastic card that opens your room door", "zh": "房卡", "zh_note": "宿舍報到時拿到。", "example": "Here's your key card. You're on level two."},
+  {"word": "condition report", "definition_en": "a form where you write down any damage in your room when you move in", "zh": "房況檢查表", "zh_note": "入住後要在期限內填，保護你的押金。", "example": "Fill in the condition report within 48 hours."},
+  {"word": "fire drill", "definition_en": "a practice of what to do if there is a fire", "zh": "消防演習", "zh_note": "宿舍會不定期舉行，警報響了要照指示離開。", "example": "There's a fire drill tomorrow at ten."},
+  {"word": "flatmate", "definition_en": "a person you share a flat or house with", "zh": "室友", "zh_note": "紐西蘭常說 flatmate，比 roommate 常用。", "example": "My flatmate is from Dunedin."},
+  {"word": "barbie", "definition_en": "a barbecue (casual NZ word)", "zh": "烤肉（BBQ）", "zh_note": "紐西蘭口語，週末常見的聚會。", "example": "We're having a barbie on Saturday."},
+  {"word": "keen", "definition_en": "interested in or wanting to do something", "zh": "有興趣、想去", "zh_note": "Keen to come? = 想來嗎？紐西蘭超常用。", "example": "Are you keen to come to the beach?"}
+ ],
+ "exercises": [
+  {"scenario_en": "At the airport", "scenario_zh": "在機場", "sentence": "I have some food to ___.", "options": ["declare", "seize", "dispose of"], "answer": "declare", "explanation_zh": "主動申報用 declare。"},
+  {"scenario_en": "Before the biosecurity check", "scenario_zh": "檢疫前", "sentence": "If you don't want it checked, you can ___ your fruit in the bin.", "options": ["dispose of", "declare", "seize"], "answer": "dispose of", "explanation_zh": "丟棄用 dispose of。"},
+  {"scenario_en": "Collecting bags", "scenario_zh": "領行李", "sentence": "My suitcase came out on the ___.", "options": ["carousel", "key card", "X-ray"], "answer": "carousel", "explanation_zh": "行李轉盤是 carousel。"},
+  {"scenario_en": "Biosecurity check", "scenario_zh": "檢疫檢查", "sentence": "The ___ asked if I had any meat in my bag.", "options": ["quarantine officer", "flatmate", "fire drill"], "answer": "quarantine officer", "explanation_zh": "問你帶什麼食物的是檢疫人員。"},
+  {"scenario_en": "On the plane", "scenario_zh": "飛機上", "sentence": "Make sure you fill in your ___ before you land.", "options": ["traveller declaration", "condition report", "key card"], "answer": "traveller declaration", "explanation_zh": "入境前填的是入境申報表。"},
+  {"scenario_en": "Biosecurity check", "scenario_zh": "檢疫檢查", "sentence": "Can you pop your bag on the belt for the ___?", "options": ["X-ray", "carousel", "barbie"], "answer": "X-ray", "explanation_zh": "行李放上輸送帶過 X 光。"},
+  {"scenario_en": "Reading the rules", "scenario_zh": "看規定", "sentence": "If you don't declare apples, you could get a $400 ___.", "options": ["instant fine", "condition report", "fire drill"], "answer": "instant fine", "explanation_zh": "當場罰款是 instant fine。"},
+  {"scenario_en": "Airport news", "scenario_zh": "機場新聞", "sentence": "Officers may ___ meat that isn't declared.", "options": ["seize", "declare", "dispose of"], "answer": "seize", "explanation_zh": "官方沒收用 seize。"},
+  {"scenario_en": "New Zealand rules", "scenario_zh": "紐西蘭規定", "sentence": "New Zealand has very strict ___ rules to keep pests out.", "options": ["biosecurity", "flatmate", "carousel"], "answer": "biosecurity", "explanation_zh": "防止病蟲害入境的是 biosecurity。"},
+  {"scenario_en": "Hall reception", "scenario_zh": "宿舍櫃台", "sentence": "Here's your ___. It opens your room on level two.", "options": ["key card", "X-ray", "barbie"], "answer": "key card", "explanation_zh": "開房門的是房卡 key card。"},
+  {"scenario_en": "Hall reception", "scenario_zh": "宿舍櫃台", "sentence": "Please fill in the ___ within 48 hours of moving in.", "options": ["condition report", "traveller declaration", "instant fine"], "answer": "condition report", "explanation_zh": "入住後填的房況表。"},
+  {"scenario_en": "Hall reception", "scenario_zh": "宿舍櫃台", "sentence": "Heads up, there's a ___ tomorrow at ten, so you'll hear the alarm.", "options": ["fire drill", "carousel", "biosecurity"], "answer": "fire drill", "explanation_zh": "預告警報會響的是消防演習。"},
+  {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "My ___ is from Dunedin. We share the kitchen.", "options": ["flatmate", "quarantine officer", "key card"], "answer": "flatmate", "explanation_zh": "一起住的人是 flatmate。"},
+  {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "A few of us are having a ___ on Saturday. Come along!", "options": ["barbie", "fire drill", "carousel"], "answer": "barbie", "explanation_zh": "週末烤肉聚會，紐西蘭說 barbie。"},
+  {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "We're going to the beach. Are you ___ to come?", "options": ["keen", "seize", "declare"], "answer": "keen", "explanation_zh": "Keen to come? = 想一起來嗎？"}
+ ]
+}

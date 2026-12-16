@@ -38,7 +38,11 @@
   {"word": "fire drill", "definition_en": "a practice of what to do if there is a fire", "zh": "消防演習", "zh_note": "宿舍會不定期舉行，警報響了要照指示離開。", "example": "There's a fire drill tomorrow at ten."},
   {"word": "flatmate", "definition_en": "a person you share a flat or house with", "zh": "室友", "zh_note": "紐西蘭常說 flatmate，比 roommate 常用。", "example": "My flatmate is from Dunedin."},
   {"word": "barbie", "definition_en": "a barbecue (casual NZ word)", "zh": "烤肉（BBQ）", "zh_note": "紐西蘭口語，週末常見的聚會。", "example": "We're having a barbie on Saturday."},
-  {"word": "keen", "definition_en": "interested in or wanting to do something", "zh": "有興趣、想去", "zh_note": "Keen to come? = 想來嗎？紐西蘭超常用。", "example": "Are you keen to come to the beach?"}
+  {"word": "keen", "definition_en": "interested in or wanting to do something", "zh": "有興趣、想去", "zh_note": "Keen to come? = 想來嗎？紐西蘭超常用。", "example": "Are you keen to come to the beach?"},
+  {"word": "agricultural product", "definition_en": "something that comes from farming, such as fruit, vegetables, seeds or plants", "zh": "農產品", "zh_note": "入境卡會問有沒有帶農產品，水果、蔬菜、種子、植物都算，有帶就要申報。", "example": "Are you carrying any agricultural products, like fruit or seeds?"},
+  {"word": "dairy product", "definition_en": "food made from milk, such as cheese, butter, yoghurt or milk powder", "zh": "乳製品", "zh_note": "起司、奶油、優格、奶粉都算乳製品，帶進紐西蘭要申報。", "example": "Milk powder is a dairy product, so I need to declare it."},
+  {"word": "laundry room", "definition_en": "a shared room with washing machines and dryers", "zh": "洗衣間", "zh_note": "宿舍大家共用的洗衣房，通常要刷卡或投幣。", "example": "The laundry room is on the ground floor, next to the kitchen."},
+  {"word": "I'm down", "definition_en": "informal: I want to join in; count me in", "zh": "我可以／算我一份", "zh_note": "朋友約你做什麼時的口語回答，意思跟 I'm keen 差不多，比較隨性。", "example": "A barbie on Saturday? Yeah, I'm down."}
  ],
  "exercises": [
   {"scenario_en": "At the airport", "scenario_zh": "在機場", "sentence": "I have some food to ___.", "options": ["declare", "seize", "dispose of"], "answer": "declare", "explanation_zh": "主動申報用 declare。"},
@@ -55,6 +59,10 @@
   {"scenario_en": "Hall reception", "scenario_zh": "宿舍櫃台", "sentence": "Heads up, there's a ___ tomorrow at ten, so you'll hear the alarm.", "options": ["fire drill", "carousel", "biosecurity"], "answer": "fire drill", "explanation_zh": "預告警報會響的是消防演習。"},
   {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "My ___ is from Dunedin. We share the kitchen.", "options": ["flatmate", "quarantine officer", "key card"], "answer": "flatmate", "explanation_zh": "一起住的人是 flatmate。"},
   {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "A few of us are having a ___ on Saturday. Come along!", "options": ["barbie", "fire drill", "carousel"], "answer": "barbie", "explanation_zh": "週末烤肉聚會，紐西蘭說 barbie。"},
-  {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "We're going to the beach. Are you ___ to come?", "options": ["keen", "seize", "declare"], "answer": "keen", "explanation_zh": "Keen to come? = 想一起來嗎？"}
+  {"scenario_en": "Shared kitchen", "scenario_zh": "共用廚房", "sentence": "We're going to the beach. Are you ___ to come?", "options": ["keen", "seize", "declare"], "answer": "keen", "explanation_zh": "Keen to come? = 想一起來嗎？"},
+  {"scenario_en": "At the biosecurity check", "scenario_zh": "檢疫櫃台", "sentence": "Are you carrying any ___, like seeds or fresh fruit?", "options": ["agricultural products", "condition reports", "key cards"], "answer": "agricultural products", "explanation_zh": "水果、種子這類來自農業的東西是 agricultural products（農產品）。"},
+  {"scenario_en": "Filling in the declaration", "scenario_zh": "填入境申報卡", "sentence": "Cheese and milk powder are both ___, so I ticked \"yes\" on the form.", "options": ["dairy products", "instant fines", "fire drills"], "answer": "dairy products", "explanation_zh": "起司、奶粉是 dairy products（乳製品），要申報。"},
+  {"scenario_en": "At hall reception", "scenario_zh": "宿舍櫃台", "sentence": "Where can I wash my clothes? – The ___ is on the ground floor.", "options": ["laundry room", "carousel", "condition report"], "answer": "laundry room", "explanation_zh": "洗衣服的地方是 laundry room（洗衣間）。"},
+  {"scenario_en": "Chatting with a flatmate", "scenario_zh": "和室友聊天", "sentence": "We're having a barbie on Saturday, wanna come? – Yeah, ___!", "options": ["I'm down", "dispose of", "quarantine officer"], "answer": "I'm down", "explanation_zh": "答應邀約的口語說法是 I'm down（算我一份）。"}
  ]
 }

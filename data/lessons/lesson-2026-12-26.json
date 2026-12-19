@@ -1,0 +1,547 @@
+{
+ "lesson": 2,
+ "date": "2026-12-26",
+ "title_en": "Moving into halls & introducing yourself",
+ "title_zh": "宿舍入住、自我介紹與介紹台灣",
+ "news": {
+  "source": "RNZ",
+  "type": "article",
+  "title": "University of Canterbury first-years forced to hunt for flats, as halls fill up",
+  "url": "https://www.rnz.co.nz/news/top/575470/university-of-canterbury-first-years-forced-to-hunt-for-flats-as-halls-fill-up",
+  "published": "2025-10-09",
+  "summary_zh": "坎特伯雷大學 2026 年的一年級宿舍有 4,147 人申請，但八棟宿舍只有 2,778 個床位，約三分之一的人第一輪沒拿到。學校在基督城的學生人數約 2.5 萬，連續第三年創新高。沒拿到宿舍的學生只能自己找 flat 或住家裡，但學校附近的房子很搶手，看房常有 40 組以上的人。",
+  "questions": [
+   {
+    "q_en": "How many students applied for a first-year hall place at UC for 2026?",
+    "q_zh": "2026 年有多少學生申請坎特伯雷大學的一年級宿舍？",
+    "options": [
+     "About 2,800",
+     "About 4,100",
+     "About 25,000",
+     "About 40"
+    ],
+    "answer": "About 4,100",
+    "explanation_zh": "文章說 4,147 students applied；2,778 是床位數，25,000 是全校在基督城的學生人數。"
+   },
+   {
+    "q_en": "Roughly how many applicants missed out in the first round of offers?",
+    "q_zh": "第一輪大約有多少比例的申請者沒拿到宿舍？",
+    "options": [
+     "Almost none",
+     "About a quarter",
+     "About a third",
+     "More than half"
+    ],
+    "answer": "About a third",
+    "explanation_zh": "4,147 人搶 2,778 個床位，大約三分之一 missed out。miss out = 沒拿到、錯過。"
+   },
+   {
+    "q_en": "What do many students do if they don't get a hall place?",
+    "q_zh": "沒拿到宿舍的學生通常怎麼辦？",
+    "options": [
+     "They change universities",
+     "They look for a flat or live at home",
+     "They stay in hotels",
+     "They wait until next year"
+    ],
+    "answer": "They look for a flat or live at home",
+    "explanation_zh": "文章說這些學生會去 flatting（和人合租房子）或住家裡。"
+   },
+   {
+    "q_en": "Why is flatting near the university hard right now?",
+    "q_zh": "為什麼現在在學校附近找房子很難？",
+    "options": [
+     "Flats are too far from campus",
+     "Landlords don't rent to students",
+     "Many groups compete for each flat",
+     "Flats are only for families"
+    ],
+    "answer": "Many groups compete for each flat",
+    "explanation_zh": "附近房子少，一間六房的 flat 看房會來 40 組以上的人，競爭很激烈。"
+   },
+   {
+    "q_en": "According to the property manager, why do senior students find flats more easily?",
+    "q_zh": "根據房仲的說法，為什麼高年級學生比較容易租到房子？",
+    "options": [
+     "They have more life skills",
+     "They pay higher rent",
+     "They know the landlords",
+     "They apply earlier"
+    ],
+    "answer": "They have more life skills",
+    "explanation_zh": "Elizabeth Goulding 說高年級生 come with lifeskills，所以比較容易被房東選上。對 Fish 的提醒：宿舍名額很搶，有床位要把握。"
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "title_en": "Checking in at reception",
+   "title_zh": "情境 1：宿舍櫃台報到",
+   "setting_zh": "你第一天到宿舍櫃台報到，要拿到房卡，還想知道房況檢查表要怎麼交。",
+   "goal_zh": "報上名字完成報到，拿到房卡，問清楚房況檢查表交到哪裡、什麼時候交。",
+   "think_about": [
+    "What will you say first when you get to the front desk?",
+    "What might reception ask you to show them?",
+    "How will you ask where and when to hand in the condition report?",
+    "What will you say if they mention a fee you don't understand?"
+   ],
+   "useful_phrases": [
+    "Hi, I'm checking in today. My name is…",
+    "Where do I hand in the condition report?",
+    "Sorry, what's the fee for?"
+   ]
+  },
+  {
+   "title_en": "Sharing the kitchen",
+   "title_zh": "情境 2：跟室友協調共用廚房",
+   "setting_zh": "你在共用廚房想放東西進冰箱，但不知道哪一層可以用，也想問倒垃圾怎麼輪。",
+   "goal_zh": "問到哪一層冰箱可以用，弄清楚倒垃圾的輪值和回收怎麼分。",
+   "think_about": [
+    "How can you ask politely before using a shelf in the fridge?",
+    "How do you ask whose turn it is to take out the rubbish?",
+    "What will you say if your flatmate uses a word you don't know?",
+    "If flatmates share the cost of milk and bread, would you join? How would you say yes or no?"
+   ],
+   "useful_phrases": [
+    "Is it okay if I use this shelf in the fridge?",
+    "Whose turn is it to take out the rubbish?",
+    "Sorry, what does … mean?"
+   ]
+  },
+  {
+   "title_en": "Reporting a problem",
+   "title_zh": "情境 3：打給宿舍辦公室報修",
+   "setting_zh": "你房間的冷暖氣機（heat pump）壞了，晚上很冷。你打電話給宿舍辦公室。",
+   "goal_zh": "說清楚房號、哪裡壞、壞成怎樣，聽懂維修人員什麼時候會來。",
+   "think_about": [
+    "How will you describe the problem in one or two sentences?",
+    "What information will the office need from you?",
+    "What will you say if you don't catch the time they give you?",
+    "Is it okay for someone to go into your room when you're not there? Decide your answer before class."
+   ],
+   "useful_phrases": [
+    "The heater in my room isn't working.",
+    "I'm in room…",
+    "Could you say that time again?"
+   ]
+  },
+  {
+   "title_en": "Meeting people at a hall BBQ",
+   "title_zh": "情境 4：宿舍迎新 BBQ",
+   "setting_zh": "宿舍開學前辦 BBQ 迎新，你遇到一個 Kiwi 同學。他對台灣不太熟。",
+   "goal_zh": "30 秒內介紹完自己；介紹台灣至少講到地點、天氣、食物三點；至少回問對方兩個問題。",
+   "think_about": [
+    "What name will you use in NZ, and how will you help people remember it?",
+    "Write your 30-second introduction: where you're from, what you study, one hobby.",
+    "How would you explain where Taiwan is to someone who confuses it with Thailand?",
+    "What Taiwanese food or place would you recommend first, and why?",
+    "What two questions can you ask back?",
+    "If someone asks about politics, what polite line can you use to change the topic?"
+   ],
+   "useful_phrases": [
+    "Hi, I'm Fish. I'm from ___ in Taiwan.",
+    "It's an island in East Asia, between Japan and the Philippines.",
+    "It's about a quarter of the size of the South Island.",
+    "In summer it's hot and humid, and in winter it's mild.",
+    "If you ever go, you have to try ___. It's ___.",
+    "What about you?",
+    "Sorry, could you say that again?",
+    "It's a long story, and people have different views on it. Can I tell you about the food instead?"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "word": "heat pump",
+   "definition_en": "a machine that heats or cools a room",
+   "zh": "冷暖氣機",
+   "zh_note": "紐西蘭的說法，很少說 air conditioner。",
+   "example": "The heat pump in my room isn't working."
+  },
+  {
+   "word": "plug-in heater",
+   "definition_en": "a small heater you plug into the wall",
+   "zh": "插電式電暖器",
+   "zh_note": "宿舍常見的移動式暖爐，報修時要說清楚是哪一種。",
+   "example": "Is it the heat pump or the plug-in heater?"
+  },
+  {
+   "word": "maintenance request",
+   "definition_en": "a report asking someone to fix something",
+   "zh": "報修單",
+   "zh_note": "宿舍辦公室收到報修會說 log a maintenance request。",
+   "example": "I'll log a maintenance request for you."
+  },
+  {
+   "word": "accommodation office",
+   "definition_en": "the office that runs student housing",
+   "zh": "宿舍辦公室",
+   "zh_note": "報修、換房、繳費都找這裡。",
+   "example": "I called the accommodation office about my heater."
+  },
+  {
+   "word": "come round",
+   "definition_en": "to come to your place for a short visit",
+   "zh": "過來（你住的地方）",
+   "zh_note": "紐澳口語，等於 come over。",
+   "example": "Someone will come round tomorrow between nine and twelve."
+  },
+  {
+   "word": "hand in",
+   "definition_en": "to give a form or work to the person who collects it",
+   "zh": "繳交",
+   "zh_note": "交表格、交作業都用 hand in。",
+   "example": "Where do I hand in the condition report?"
+  },
+  {
+   "word": "replacement fee",
+   "definition_en": "money you pay to get a new one of something you lost",
+   "zh": "補發費",
+   "zh_note": "房卡弄丟要付這筆錢。",
+   "example": "If you lose your key card, there's a replacement fee."
+  },
+  {
+   "word": "rubbish",
+   "definition_en": "things you throw away",
+   "zh": "垃圾",
+   "zh_note": "紐澳說法，美國說 trash。",
+   "example": "Whose turn is it to take out the rubbish?"
+  },
+  {
+   "word": "roster",
+   "definition_en": "a list that shows whose turn it is to do a job",
+   "zh": "輪值表",
+   "zh_note": "共用廚房常貼一張 rubbish roster。",
+   "example": "Check the roster on the fridge."
+  },
+  {
+   "word": "recycling",
+   "definition_en": "bottles, cans and paper that can be used again",
+   "zh": "資源回收",
+   "zh_note": "基督城的回收桶是黃色的。",
+   "example": "Recycling goes in the yellow bin."
+  },
+  {
+   "word": "food scraps",
+   "definition_en": "small bits of leftover food you throw away",
+   "zh": "廚餘",
+   "zh_note": "基督城的廚餘放綠色桶。",
+   "example": "Food scraps go in the green bin."
+  },
+  {
+   "word": "chip in",
+   "definition_en": "to give some money together with other people",
+   "zh": "一起出錢",
+   "zh_note": "室友常一起出錢買牛奶、麵包。",
+   "example": "Some of us chip in for milk and bread each week."
+  },
+  {
+   "word": "quiet hours",
+   "definition_en": "times when you must keep noise down",
+   "zh": "安靜時段",
+   "zh_note": "宿舍規定一定會寫，違規可能被罰。",
+   "example": "Quiet hours start at 11 PM on weeknights."
+  },
+  {
+   "word": "fire alarm",
+   "definition_en": "a loud bell or sound that warns people about a fire",
+   "zh": "火災警報",
+   "zh_note": "第 1 堂學了 fire drill（演習），這個是真的警報器。",
+   "example": "If the fire alarm goes off, leave the building straight away."
+  },
+  {
+   "word": "assembly point",
+   "definition_en": "the place where everyone meets after leaving a building in an emergency",
+   "zh": "集合點",
+   "zh_note": "火警後要去這裡點名。",
+   "example": "The assembly point is on the field behind the hall."
+  },
+  {
+   "word": "sign in",
+   "definition_en": "to write your name when you arrive somewhere, often for a visitor",
+   "zh": "登記（訪客）",
+   "zh_note": "宿舍訪客常要在櫃台登記。",
+   "example": "You need to sign in your guests at reception."
+  },
+  {
+   "word": "dairy",
+   "definition_en": "a small corner shop that sells food and everyday things",
+   "zh": "街角小店",
+   "zh_note": "紐西蘭的說法，不是乳製品；比台灣的便利商店小、東西少。",
+   "example": "I'm going to the dairy to get some milk."
+  },
+  {
+   "word": "cheers",
+   "definition_en": "thanks",
+   "zh": "謝啦",
+   "zh_note": "Kiwi 很常用來道謝，不只是乾杯。",
+   "example": "Cheers for that!"
+  },
+  {
+   "word": "fair enough",
+   "definition_en": "used to say something seems reasonable",
+   "zh": "有道理、可以理解",
+   "zh_note": "對方解釋完原因時常用的回應。",
+   "example": "You need the shelf for your milk? Fair enough."
+  },
+  {
+   "word": "get used to",
+   "definition_en": "to become comfortable with something new",
+   "zh": "習慣",
+   "zh_note": "剛到時很好用：I'm still getting used to everything.",
+   "example": "I'm still getting used to the cold."
+  },
+  {
+   "word": "international student",
+   "definition_en": "a student who comes from another country to study",
+   "zh": "國際學生",
+   "zh_note": "學校文件和 tutorial 自我介紹都會用到。",
+   "example": "I'm an international student from Taiwan."
+  },
+  {
+   "word": "orientation",
+   "definition_en": "the first week of events that welcome new students",
+   "zh": "迎新",
+   "zh_note": "開學前的活動，認識人的最好時機，也常聽到 O-Week。",
+   "example": "I met my flatmates during orientation."
+  },
+  {
+   "word": "tutorial",
+   "definition_en": "a small class where students discuss the lecture with a tutor",
+   "zh": "小組討論課",
+   "zh_note": "第一堂通常要每個人自我介紹。",
+   "example": "In my first tutorial, everyone introduced themselves."
+  },
+  {
+   "word": "hometown",
+   "definition_en": "the town or city you come from",
+   "zh": "家鄉",
+   "zh_note": "常接在 I'm from 後面。",
+   "example": "My hometown is famous for its night markets."
+  },
+  {
+   "word": "night market",
+   "definition_en": "an outdoor market that opens in the evening and sells food and other things",
+   "zh": "夜市",
+   "zh_note": "介紹台灣最好用的話題。",
+   "example": "Night markets are the best part of Taiwan."
+  },
+  {
+   "word": "humid",
+   "definition_en": "hot and wet in a way that feels sticky",
+   "zh": "潮濕悶熱",
+   "zh_note": "形容台灣的夏天。",
+   "example": "Summer in Taiwan is hot and humid."
+  },
+  {
+   "word": "typhoon",
+   "definition_en": "a very strong tropical storm with heavy wind and rain",
+   "zh": "颱風",
+   "zh_note": "紐西蘭附近的叫 cyclone，Kiwi 比較熟這個字。",
+   "example": "We get a few typhoons every summer."
+  },
+  {
+   "word": "bubble tea",
+   "definition_en": "a sweet milk tea drink with chewy tapioca balls",
+   "zh": "珍珠奶茶",
+   "zh_note": "可以順便說它起源於台灣。",
+   "example": "Bubble tea actually comes from Taiwan."
+  },
+  {
+   "word": "convenience store",
+   "definition_en": "a small shop that stays open long hours and sells food and everyday things",
+   "zh": "便利商店",
+   "zh_note": "台灣到處都是，功能比紐西蘭的 dairy 多很多。",
+   "example": "In Taiwan, there's a convenience store on almost every corner."
+  },
+  {
+   "word": "fun fact",
+   "definition_en": "a short, interesting fact about someone or something",
+   "zh": "趣味小事",
+   "zh_note": "當 1 分鐘自我介紹的結尾很好用。",
+   "example": "One fun fact about me is that my name is Fish."
+  }
+ ],
+ "exercises": [
+  {
+   "scenario_en": "At reception",
+   "scenario_zh": "宿舍櫃台",
+   "sentence": "Where do I ___ the condition report?",
+   "options": [
+    "hand in",
+    "sign in",
+    "chip in"
+   ],
+   "answer": "hand in",
+   "explanation_zh": "交表格用 hand in；sign in 是登記，chip in 是一起出錢。"
+  },
+  {
+   "scenario_en": "At reception",
+   "scenario_zh": "宿舍櫃台",
+   "sentence": "If you lose your key card, there's a ___.",
+   "options": [
+    "replacement fee",
+    "maintenance request",
+    "roster"
+   ],
+   "answer": "replacement fee",
+   "explanation_zh": "補發房卡要付的錢是 replacement fee。"
+  },
+  {
+   "scenario_en": "At reception",
+   "scenario_zh": "宿舍櫃台",
+   "sentence": "Your friends can visit, but you need to ___ your guests at the front desk.",
+   "options": [
+    "sign in",
+    "hand in",
+    "come round"
+   ],
+   "answer": "sign in",
+   "explanation_zh": "訪客要在櫃台登記：sign in your guests。"
+  },
+  {
+   "scenario_en": "Shared kitchen",
+   "scenario_zh": "共用廚房",
+   "sentence": "Whose turn is it to take out the ___?",
+   "options": [
+    "rubbish",
+    "roster",
+    "recycling"
+   ],
+   "answer": "rubbish",
+   "explanation_zh": "take out the rubbish = 倒垃圾。"
+  },
+  {
+   "scenario_en": "Shared kitchen",
+   "scenario_zh": "共用廚房",
+   "sentence": "Check the ___ on the fridge. You're on Thursday this week.",
+   "options": [
+    "roster",
+    "dairy",
+    "assembly point"
+   ],
+   "answer": "roster",
+   "explanation_zh": "寫誰哪天輪值的表叫 roster。"
+  },
+  {
+   "scenario_en": "Shared kitchen",
+   "scenario_zh": "共用廚房",
+   "sentence": "Bottles and cans go in the yellow bin. That's the ___.",
+   "options": [
+    "recycling",
+    "food scraps",
+    "rubbish"
+   ],
+   "answer": "recycling",
+   "explanation_zh": "瓶罐是可回收的 recycling。"
+  },
+  {
+   "scenario_en": "Shared kitchen",
+   "scenario_zh": "共用廚房",
+   "sentence": "Some of us ___ for milk and bread each week. Keen to join?",
+   "options": [
+    "chip in",
+    "hand in",
+    "sign in"
+   ],
+   "answer": "chip in",
+   "explanation_zh": "大家一起出錢 = chip in。"
+  },
+  {
+   "scenario_en": "Calling the office",
+   "scenario_zh": "打給宿舍辦公室",
+   "sentence": "It's the ___, not the plug-in heater. It doesn't turn on at all.",
+   "options": [
+    "heat pump",
+    "fire alarm",
+    "convenience store"
+   ],
+   "answer": "heat pump",
+   "explanation_zh": "牆上的冷暖氣機叫 heat pump。"
+  },
+  {
+   "scenario_en": "Calling the office",
+   "scenario_zh": "打給宿舍辦公室",
+   "sentence": "OK, I'll log a ___ for you. Someone will come round tomorrow morning.",
+   "options": [
+    "maintenance request",
+    "replacement fee",
+    "fun fact"
+   ],
+   "answer": "maintenance request",
+   "explanation_zh": "報修單 = maintenance request。come round 是「過來」的意思。"
+  },
+  {
+   "scenario_en": "Hall rules",
+   "scenario_zh": "宿舍規定",
+   "sentence": "Please keep the noise down. It's ___ after 11 PM.",
+   "options": [
+    "quiet hours",
+    "orientation",
+    "tutorial"
+   ],
+   "answer": "quiet hours",
+   "explanation_zh": "晚上要保持安靜的時段是 quiet hours。"
+  },
+  {
+   "scenario_en": "Hall rules",
+   "scenario_zh": "宿舍規定",
+   "sentence": "When the fire alarm goes off, go straight to the ___.",
+   "options": [
+    "assembly point",
+    "accommodation office",
+    "night market"
+   ],
+   "answer": "assembly point",
+   "explanation_zh": "火警後集合點名的地方是 assembly point。"
+  },
+  {
+   "scenario_en": "Hall BBQ",
+   "scenario_zh": "宿舍迎新 BBQ",
+   "sentence": "I'm an ___ from Taiwan, studying International Business.",
+   "options": [
+    "international student",
+    "orientation",
+    "tutorial"
+   ],
+   "answer": "international student",
+   "explanation_zh": "從國外來念書的學生 = international student。"
+  },
+  {
+   "scenario_en": "Hall BBQ",
+   "scenario_zh": "宿舍迎新 BBQ",
+   "sentence": "In summer it's really hot and ___, and we get typhoons.",
+   "options": [
+    "humid",
+    "mild",
+    "fair enough"
+   ],
+   "answer": "humid",
+   "explanation_zh": "又熱又濕黏 = humid。"
+  },
+  {
+   "scenario_en": "Hall BBQ",
+   "scenario_zh": "宿舍迎新 BBQ",
+   "sentence": "If you ever go to Taiwan, you have to visit a ___. The food is amazing.",
+   "options": [
+    "night market",
+    "dairy",
+    "roster"
+   ],
+   "answer": "night market",
+   "explanation_zh": "台灣晚上吃小吃的地方是 night market。"
+  },
+  {
+   "scenario_en": "Hall BBQ",
+   "scenario_zh": "宿舍迎新 BBQ",
+   "sentence": "It's only been a few days. I'm still ___ everything.",
+   "options": [
+    "getting used to",
+    "chipping in",
+    "signing in"
+   ],
+   "answer": "getting used to",
+   "explanation_zh": "still getting used to = 還在習慣。"
+  }
+ ]
+}

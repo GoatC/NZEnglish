@@ -1,0 +1,180 @@
+{
+  "lesson": 3,
+  "date": "2027-01-02",
+  "title_en": "Getting a SIM Card and Opening a Bank Account",
+  "title_zh": "辦門號、開銀行戶頭",
+  "news": {
+    "source": "RNZ",
+    "type": "article",
+    "title": "Are you paying for phone data you don't use? New rules aim to help",
+    "url": "https://www.rnz.co.nz/news/business/3091825/are-you-paying-for-phone-data-you-don-t-use-new-rules-aim-to-help",
+    "published": "2026-12-08",
+    "summary_zh": "紐西蘭商業委員會（Commerce Commission）要求電信公司讓客戶看清楚自己付了什麼錢、用了多少，並在客戶付太多時通知他們。三大電信公司（One NZ、Spark、2degrees）之前自願承諾改善，但透明度降到五年來最低。新規定要電信公司每年給客戶一份用量和花費摘要，並在網路上保留 12 個月的用量資料。委員會估計，消費者每年在手機方案上多花約 5,000 萬紐幣。違規的公司可能被告上法院，每次違規最高罰 30 萬紐幣。",
+    "questions": [
+      {
+        "q_en": "What does the Commerce Commission want phone providers to do?",
+        "q_zh": "商業委員會希望電信公司做什麼？",
+        "options": [
+          "Show customers what they are paying for and tell them if they are overpaying",
+          "Give every customer free data for a year",
+          "Stop selling prepay plans",
+          "Build more phone towers in rural areas"
+        ],
+        "answer": "Show customers what they are paying for and tell them if they are overpaying",
+        "explanation_zh": "文章第一句就說委員會要電信公司讓客戶看到實際付了什麼，並在付太多時通知客戶。"
+      },
+      {
+        "q_en": "Someone pays for 20GB of data a month but only uses 5GB. According to the commissioner, what should they be able to do?",
+        "q_zh": "有人每月付 20GB 的錢，卻只用 5GB。委員說他們應該能做到什麼？",
+        "options": [
+          "Get the unused 15GB as cash",
+          "Easily see this on their account",
+          "Give the extra data to a friend",
+          "Change to a new provider for free"
+        ],
+        "answer": "Easily see this on their account",
+        "explanation_zh": "委員舉這個例子，是說客戶應該能在帳戶裡輕鬆看到自己用的比付的少很多。"
+      },
+      {
+        "q_en": "Under the new code, how much usage information must providers keep easily available online?",
+        "q_zh": "照新規定，電信公司要在網路上保留多久的用量資料？",
+        "options": ["3 months", "6 months", "12 months", "5 years"],
+        "answer": "12 months",
+        "explanation_zh": "新規定要求保留 12 個月的用量資料。5 years 是文中「透明度五年來最低」的數字，別搞混。"
+      },
+      {
+        "q_en": "How much does the commission think consumers overspend on phone plans each year?",
+        "q_zh": "委員會估計消費者每年在手機方案上多花多少錢？",
+        "options": ["About $5 million", "About $50 million", "About $300,000", "About $100,000"],
+        "answer": "About $50 million",
+        "explanation_zh": "文中寫 $50m，也就是 5,000 萬紐幣。30 萬和 10 萬是罰款金額。"
+      },
+      {
+        "q_en": "What could happen if a provider breaks the new code?",
+        "q_zh": "如果電信公司違反新規定，可能會怎樣？",
+        "options": [
+          "Nothing, because the code is only voluntary",
+          "It has to give customers a free phone",
+          "It could be taken to court and fined up to $300,000 for each breach",
+          "It loses its licence the next day"
+        ],
+        "answer": "It could be taken to court and fined up to $300,000 for each breach",
+        "explanation_zh": "委員說這個規定「有牙齒」（has teeth），違規可以告上法院，每次違規最高罰 30 萬紐幣，另有每日罰款。"
+      }
+    ]
+  },
+  "scenarios": [
+    {
+      "title_en": "Getting a prepay SIM at a phone shop",
+      "title_zh": "在電信門市辦預付門號",
+      "setting_zh": "你剛到基督城，走進一家電信門市，想辦一張預付 SIM 卡，流量要夠用，也想知道沒用完的流量會不會留到下個月。",
+      "goal_zh": "說清楚要預付還是月租、需要多少流量，問清楚價格、有效天數和流量能不能 roll over，並確認你的手機能不能用。",
+      "think_about": [
+        "How would you say you want a prepay SIM with a lot of data?",
+        "What will you ask to check if your phone is unlocked or works with an eSIM?",
+        "How do you ask how much it costs and how long it lasts?",
+        "How do you ask if unused data rolls over?",
+        "If the staff talk too fast about prices, what will you say?"
+      ],
+      "useful_phrases": [
+        "I'd like a prepay SIM with plenty of data.",
+        "Is my phone unlocked? Does it work with an eSIM?",
+        "How much is it per month, and does unused data roll over?",
+        "How long does the data last?",
+        "Sorry, was that fifteen or fifty?",
+        "Could you write the price down for me?"
+      ]
+    },
+    {
+      "title_en": "Opening a student bank account",
+      "title_zh": "到銀行開學生帳戶",
+      "setting_zh": "你到一家銀行分行，想開一個學生帳戶，之後要用金融卡在店裡刷 EFTPOS，也可能收台灣家人匯來的錢。",
+      "goal_zh": "說出你想開學生帳戶，聽懂行員要哪些文件，回答帳戶用途的問題，並問清楚手續費和金融卡什麼時候會到。",
+      "think_about": [
+        "How do you tell the bank you want to open a student account?",
+        "Which documents might they ask for, and how do you ask what you need?",
+        "What will you say if you don't have an IRD number yet?",
+        "How do you ask whether there are any monthly fees?",
+        "How will you answer if they ask why you need the account?"
+      ],
+      "useful_phrases": [
+        "I'd like to open a student account. What documents do I need?",
+        "I've got my passport and a letter from my hall as proof of address.",
+        "I don't have an IRD number yet. Is that okay?",
+        "Are there any monthly fees?",
+        "When will my debit card arrive?",
+        "Mostly for daily spending and money from my family in Taiwan."
+      ]
+    },
+    {
+      "title_en": "Calling about your phone balance",
+      "title_zh": "打電話問餘額和儲值",
+      "setting_zh": "你的流量快用完了，打電話給電信客服。對方會念數字：你的號碼、餘額、到期日，還會告訴你怎麼儲值。",
+      "goal_zh": "說出自己的電話號碼，聽懂餘額、價格和到期日，問清楚怎麼儲值，聽不懂數字時請對方重複。",
+      "think_about": [
+        "How do you say your phone number in English, with double and oh?",
+        "How do you say a price like $5.99 the Kiwi way?",
+        "What will you ask to find out when your data expires?",
+        "How do you ask where or how you can top up?",
+        "How do you check a number you are not sure about?"
+      ],
+      "useful_phrases": [
+        "Hi, I'm running out of data. Could you check my balance?",
+        "My number is oh-two-one, double four, ...",
+        "When does my data expire?",
+        "How can I top up?",
+        "Sorry, did you say the fourteenth or the fortieth?",
+        "Could you read that number again, please?"
+      ]
+    }
+  ],
+  "vocab": [
+    {"word": "prepay", "definition_en": "a phone plan you pay for before you use it", "zh": "預付", "zh_note": "先儲值再使用的門號方案，紐西蘭常說 prepay，不太說 prepaid plan。", "example": "I'd like a prepay SIM with plenty of data."},
+    {"word": "pay monthly", "definition_en": "a plan where you get a bill every month", "zh": "月租", "zh_note": "每個月收帳單的方案，通常要綁約或用信用卡扣款。", "example": "Pay monthly is cheaper if you use a lot of data."},
+    {"word": "top up", "definition_en": "to add more credit to a prepaid phone or card", "zh": "儲值", "zh_note": "替預付門號加錢，也可以當名詞：a top-up。", "example": "You can top up online or in the app."},
+    {"word": "data", "definition_en": "the amount of internet you can use on your phone", "zh": "行動上網流量", "zh_note": "單位常說 gigs，例如 20 gigs of data。", "example": "How much data do I get for $30?"},
+    {"word": "roll over", "definition_en": "when unused data or minutes move to the next month", "zh": "未用完的流量累積到下期", "zh_note": "問方案時一定要問：Does unused data roll over?", "example": "Unused data rolls over to next month."},
+    {"word": "unlocked", "definition_en": "a phone that can use a SIM from any company", "zh": "沒有鎖卡", "zh_note": "在台灣綁約買的手機可能有鎖，換紐西蘭 SIM 前要確認。", "example": "Is my phone unlocked?"},
+    {"word": "eSIM", "definition_en": "a digital SIM built into the phone, with no physical card", "zh": "數位 SIM 卡", "zh_note": "不用插卡，掃 QR code 就能開通，要先確認手機支援。", "example": "Does this plan work with an eSIM?"},
+    {"word": "plan", "definition_en": "a package of data, calls and texts that you pay for", "zh": "方案", "zh_note": "電信方案，例如 a $40 plan。", "example": "Which plan is best for a student?"},
+    {"word": "balance", "definition_en": "the amount of money or credit left in an account", "zh": "餘額", "zh_note": "門號、銀行帳戶都用 balance。", "example": "Could you check my balance, please?"},
+    {"word": "expire", "definition_en": "to stop being valid after a certain date", "zh": "到期、失效", "zh_note": "預付流量通常有有效天數，到期沒用完可能就沒了。", "example": "When does my data expire?"},
+    {"word": "coverage", "definition_en": "the area where a phone network works", "zh": "訊號涵蓋範圍", "zh_note": "去郊外健行前，Kiwi 常會問哪家 coverage 比較好。", "example": "Is the coverage good on campus?"},
+    {"word": "telco", "definition_en": "a company that provides phone and internet services", "zh": "電信公司", "zh_note": "telecommunications company 的口語縮寫，新聞常用。", "example": "The three big telcos are One NZ, Spark and 2degrees."},
+    {"word": "usage", "definition_en": "how much of something you have used", "zh": "用量", "zh_note": "看帳單或 app 時常見：data usage。", "example": "You can check your data usage in the app."},
+    {"word": "EFTPOS", "definition_en": "the New Zealand system for paying by debit card in shops", "zh": "紐西蘭的金融卡刷卡系統", "zh_note": "結帳時店員常問：EFTPOS or credit?", "example": "Can I pay by EFTPOS?"},
+    {"word": "debit card", "definition_en": "a bank card that takes money straight from your account", "zh": "金融卡、簽帳卡", "zh_note": "直接從帳戶扣錢，跟信用卡不同。", "example": "Your debit card will arrive in the mail."},
+    {"word": "proof of address", "definition_en": "a document that shows where you live", "zh": "地址證明", "zh_note": "開戶常會要，可以請宿舍開證明信。", "example": "Do you have proof of address?"},
+    {"word": "IRD number", "definition_en": "your New Zealand tax number", "zh": "紐西蘭稅號", "zh_note": "打工一定要有，開戶時銀行也可能問。", "example": "I don't have an IRD number yet."},
+    {"word": "student account", "definition_en": "a bank account made for students, often with lower fees", "zh": "學生帳戶", "zh_note": "開戶時直接說 I'd like to open a student account.", "example": "I'd like to open a student account."},
+    {"word": "photo ID", "definition_en": "an official card or document with your picture on it", "zh": "附照片的身分證件", "zh_note": "國際學生最常用的是護照。", "example": "Can I see some photo ID? Your passport is fine."},
+    {"word": "teller", "definition_en": "a person who works at the counter in a bank", "zh": "銀行櫃員", "zh_note": "也可能聽到 banker 或 customer service。", "example": "Ask the teller at the front counter."},
+    {"word": "account number", "definition_en": "the number that identifies your bank account", "zh": "帳號", "zh_note": "紐西蘭的帳號很長，念的時候常一組一組念。", "example": "Could you read your account number back to me?"},
+    {"word": "transaction", "definition_en": "a payment or movement of money in or out of an account", "zh": "交易", "zh_note": "銀行 app 裡的每一筆紀錄都叫 transaction。", "example": "I don't recognise this transaction."},
+    {"word": "deposit", "definition_en": "to put money into a bank account", "zh": "存款", "zh_note": "也可以當名詞：a deposit。", "example": "I'd like to deposit some cash."},
+    {"word": "withdraw", "definition_en": "to take money out of a bank account", "zh": "提款", "zh_note": "名詞是 withdrawal。", "example": "How much can I withdraw from the ATM?"},
+    {"word": "transfer", "definition_en": "to move money from one account to another", "zh": "轉帳、匯款", "zh_note": "從台灣匯錢過來叫 an international transfer。", "example": "My parents will transfer money from Taiwan."},
+    {"word": "fee", "definition_en": "money you pay for a service", "zh": "手續費", "zh_note": "開戶時記得問：Are there any monthly fees?", "example": "Is there a fee for international transfers?"},
+    {"word": "PIN", "definition_en": "a secret number you use with your card", "zh": "密碼", "zh_note": "念成一個字 pin，不是一個字母一個字母念。", "example": "Please enter your PIN."},
+    {"word": "contactless", "definition_en": "paying by holding your card or phone near the reader", "zh": "感應支付", "zh_note": "也常聽到 tap：Just tap your card.", "example": "You can pay contactless for small amounts."},
+    {"word": "working day", "definition_en": "a weekday that is not a public holiday", "zh": "工作天", "zh_note": "銀行說 3 to 5 working days，不含週末和國定假日。", "example": "Your card will arrive in five working days."},
+    {"word": "double", "definition_en": "used when saying the same number twice in a row", "zh": "兩個相同的數字", "zh_note": "念電話號碼時 44 念 double four，0 常念 oh。", "example": "My number is oh-two-one, double four, five six."}
+  ],
+  "exercises": [
+    {"scenario_en": "At a phone shop", "scenario_zh": "在電信門市", "sentence": "I don't want a monthly bill. I'd like a ___ SIM, please.", "options": ["prepay", "transfer", "coverage"], "answer": "prepay", "explanation_zh": "不想每月收帳單，就是先付錢的 prepay。"},
+    {"scenario_en": "Running out of credit", "scenario_zh": "門號沒錢了", "sentence": "My credit is almost gone, so I need to ___ my phone.", "options": ["top up", "withdraw", "expire"], "answer": "top up", "explanation_zh": "替預付門號加錢叫 top up。withdraw 是從銀行提款。"},
+    {"scenario_en": "Asking about a plan", "scenario_zh": "問方案細節", "sentence": "If I don't use all my data, does it ___ to next month?", "options": ["roll over", "top up", "deposit"], "answer": "roll over", "explanation_zh": "沒用完的流量留到下個月叫 roll over。"},
+    {"scenario_en": "Checking your phone", "scenario_zh": "確認手機能不能用", "sentence": "I bought this phone in Taiwan. Is it ___, so I can use a New Zealand SIM?", "options": ["unlocked", "contactless", "expired"], "answer": "unlocked", "explanation_zh": "能用任何電信公司的 SIM，就是沒鎖卡 unlocked。"},
+    {"scenario_en": "Calling customer service", "scenario_zh": "打給客服", "sentence": "Could you check how much money is left? What's my ___?", "options": ["balance", "usage", "fee"], "answer": "balance", "explanation_zh": "剩下多少錢是 balance。usage 是用了多少。"},
+    {"scenario_en": "Asking about dates", "scenario_zh": "問到期日", "sentence": "My data is valid for 28 days. When does it ___?", "options": ["expire", "transfer", "roll over"], "answer": "expire", "explanation_zh": "到期失效叫 expire。"},
+    {"scenario_en": "Hiking outside the city", "scenario_zh": "去郊外健行", "sentence": "Before we go hiking, which company has better ___ in the mountains?", "options": ["coverage", "balance", "PIN"], "answer": "coverage", "explanation_zh": "訊號涵蓋範圍是 coverage。"},
+    {"scenario_en": "Paying at a shop", "scenario_zh": "店裡結帳", "sentence": "The cashier asked, \"___ or credit?\"", "options": ["EFTPOS", "IRD number", "eSIM"], "answer": "EFTPOS", "explanation_zh": "紐西蘭店員結帳常問 EFTPOS or credit?，問你用金融卡還是信用卡。"},
+    {"scenario_en": "Opening an account", "scenario_zh": "開戶", "sentence": "The bank needs a letter from your hall as ___.", "options": ["proof of address", "photo ID", "account number"], "answer": "proof of address", "explanation_zh": "宿舍開的信是用來證明你住哪裡，所以是 proof of address。護照才是 photo ID。"},
+    {"scenario_en": "Getting a part-time job", "scenario_zh": "找打工", "sentence": "Before you start your part-time job, you need an ___ for tax.", "options": ["IRD number", "account number", "eSIM"], "answer": "IRD number", "explanation_zh": "紐西蘭的稅號叫 IRD number，打工一定要有。"},
+    {"scenario_en": "At the bank counter", "scenario_zh": "銀行櫃台", "sentence": "Can I see some ___? Your passport is fine.", "options": ["photo ID", "proof of address", "debit card"], "answer": "photo ID", "explanation_zh": "附照片的證件是 photo ID，護照就可以。"},
+    {"scenario_en": "Money from home", "scenario_zh": "家人匯錢", "sentence": "My parents will ___ some money from Taiwan every month.", "options": ["transfer", "withdraw", "top up"], "answer": "transfer", "explanation_zh": "從一個帳戶把錢轉到另一個帳戶叫 transfer。"},
+    {"scenario_en": "Asking about costs", "scenario_zh": "問費用", "sentence": "Is there a monthly ___ for a student account?", "options": ["fee", "balance", "transaction"], "answer": "fee", "explanation_zh": "服務要付的錢是 fee，手續費、月費都可以用。"},
+    {"scenario_en": "Waiting for your card", "scenario_zh": "等金融卡寄來", "sentence": "Your card will arrive in three to five ___, so not on the weekend.", "options": ["working days", "transactions", "deposits"], "answer": "working days", "explanation_zh": "不含週末和假日的日子叫 working days。"},
+    {"scenario_en": "Saying your phone number", "scenario_zh": "念電話號碼", "sentence": "My number ends in 44, so I say \"___ four\".", "options": ["double", "plan", "PIN"], "answer": "double", "explanation_zh": "重複的數字用 double，44 念 double four。"}
+  ]
+}

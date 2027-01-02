@@ -213,6 +213,12 @@ h1, h2, h3, p { margin: 0; }
 .think-label { font-size: .84rem; font-weight: 700; color: #8a5a07; }
 .think ul { margin: 6px 0 0; padding-left: 1.2em; }
 .think li + li { margin-top: 4px; }
+.write { margin-top: 12px; }
+.write-label { display: block; font-size: .84rem; font-weight: 700; margin-bottom: 6px; }
+.write-label .hint { font-size: .78rem; color: var(--muted); font-weight: 400; }
+.write-input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; line-height: 1.5; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; resize: vertical; }
+.write-input:focus { outline: 2px solid #1f5f53; outline-offset: 1px; }
+.write-status { display: block; min-height: 1.2em; font-size: .78rem; color: var(--muted); margin-top: 4px; }
 .phrases { margin-top: 12px; border: 1.5px dashed var(--line); border-radius: 10px; }
 .phrases summary {
   cursor: pointer; padding: 12px 14px; font-weight: 600; color: var(--brand); list-style: none;

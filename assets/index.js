@@ -23,6 +23,7 @@
   }
 
   NZ.fetchJSON('data/index.json').then(function (lessons) {
+    NZ.syncAll(lessons);
     lessons.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
     list.textContent = '';
     if (!lessons.length) {

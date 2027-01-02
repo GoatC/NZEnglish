@@ -35,15 +35,146 @@
   function loadProgress(date) {
     try {
       var p = JSON.parse(localStorage.getItem(storeKey(date)) || '{}');
-      return { news: p.news || {}, ex: p.ex || {} };
+      return { news: p.news || {}, ex: p.ex || {}, sc: p.sc || {} };
     } catch (e) {
-      return { news: {}, ex: {} };
+      return { news: {}, ex: {}, sc: {} };
     }
   }
 
-  function saveProgress(date, p) {
+  function saveProgress(date, p, opts) {
     try { localStorage.setItem(storeKey(date), JSON.stringify(p)); } catch (e) { /* private mode */ }
+    scheduleSync(date, opts && opts.delay != null ? opts.delay : 800);
   }
+
+  /* ---------- Send answers to the teacher (Supabase, insert-only) ----------
+     The browser can only INSERT rows; it can't read anything back.
+     Each change (answer / clear) becomes one row. A per-lesson "synced"
+     snapshot in localStorage remembers what was already sent, so answers
+     made offline (or before this feature existed) are sent later. */
+  var SB_URL = 'https://gtofgwfiiryfyhhjrpnk.supabase.co/rest/v1/attempts';
+  var SB_KEY = 'sb_publishable_avnXTm3QhbLTy02z7qV3tg_n6G_MsDf';
+  var SECTION = { news: 'news', ex: 'ex', sc: 'scenario' };
+  var graders = {};   // date -> function(kind, index, answer) -> true/false/null
+  var timers = {};
+  var chains = {};
+
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+
+  // Teacher's own device: open any page once with ?teacher=1 so your test
+  // answers are not sent (?teacher=0 turns sending back on).
+  (function () {
+    var t = new URLSearchParams(location.search).get('teacher');
+    if (t === '1') lsSet('nzenglish:teacher', '1');
+    if (t === '0') lsSet('nzenglish:teacher', '0');
+  })();
+  function isTeacher() { return lsGet('nzenglish:teacher') === '1'; }
+
+  function deviceId() {
+    var id = lsGet('nzenglish:device');
+    if (!id) {
+      id = 'd-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+      lsSet('nzenglish:device', id);
+    }
+    return id;
+  }
+
+  function flatten(p) {
+    var out = {};
+    Object.keys(SECTION).forEach(function (kind) {
+      var part = p[kind] || {};
+      Object.keys(part).forEach(function (i) {
+        var v = part[i];
+        if (v == null || v === '') return;
+        out[kind + ':' + i] = String(v);
+      });
+    });
+    return out;
+  }
+
+  function loadSynced(date) {
+    try { return JSON.parse(lsGet('nzenglish:synced:' + date) || '{}'); } catch (e) { return {}; }
+  }
+
+  function setGrader(date, fn) { graders[date] = fn; }
+
+  function scheduleSync(date, delay) {
+    clearTimeout(timers[date]);
+    timers[date] = setTimeout(function () { syncDate(date); }, delay || 0);
+  }
+
+  function syncDate(date, keepalive) {
+    clearTimeout(timers[date]);
+    var run = function () {
+      if (isTeacher()) return;
+      var cur = flatten(loadProgress(date));
+      var prev = loadSynced(date);
+      var rows = [];
+      var now = new Date().toISOString();
+      var grade = graders[date];
+      function row(key, action, answer) {
+        var k = key.split(':');
+        var r = {
+          device_id: deviceId(), lesson_date: date, section: SECTION[k[0]], q_index: Number(k[1]),
+          action: action, answer: answer, client_ts: now, is_correct: null
+        };
+        if (action === 'answer' && k[0] !== 'sc' && grade) {
+          var g = grade(k[0], Number(k[1]), answer);
+          r.is_correct = g == null ? null : !!g;
+        }
+        return r;
+      }
+      Object.keys(cur).forEach(function (key) {
+        if (cur[key] !== prev[key]) rows.push(row(key, 'answer', cur[key].slice(0, 4000)));
+      });
+      Object.keys(prev).forEach(function (key) {
+        if (!(key in cur)) rows.push(row(key, 'clear', null));
+      });
+      if (!rows.length) return;
+      return fetch(SB_URL, {
+        method: 'POST',
+        keepalive: !!keepalive,
+        headers: { 'apikey': SB_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' },
+        body: JSON.stringify(rows)
+      }).then(function (r) {
+        if (r.ok) lsSet('nzenglish:synced:' + date, JSON.stringify(cur));
+      });
+    };
+    chains[date] = (chains[date] || Promise.resolve()).then(run).catch(function () { /* offline: retried later */ });
+    return chains[date];
+  }
+
+  // Send anything not yet sent, for every lesson stored on this device.
+  function syncAll(index) {
+    if (isTeacher()) return;
+    var dates = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var m = /^nzenglish:(\d{4}-\d{2}-\d{2})$/.exec(localStorage.key(i));
+        if (m) dates.push(m[1]);
+      }
+    } catch (e) { return; }
+    dates.forEach(function (d) {
+      var entry = (index || []).filter(function (l) { return l.date === d; })[0];
+      var ready = graders[d] || !entry ? Promise.resolve() :
+        fetchJSON('data/' + entry.file).then(function (lesson) { setGrader(d, graderFor(lesson)); }, function () {});
+      ready.then(function () { syncDate(d); });
+    });
+  }
+
+  function graderFor(lesson) {
+    return function (kind, i, answer) {
+      var list = kind === 'news' ? (lesson.news && lesson.news.questions) : lesson.exercises;
+      var item = list && list[i];
+      return item ? answer === item.answer : null;
+    };
+  }
+
+  // Flush pending changes when the page is hidden or closed.
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState !== 'hidden') return;
+    Object.keys(timers).forEach(function (d) { syncDate(d, true); });
+  });
 
   // Deterministic shuffle so option order is stable across reloads.
   function hash(str) {
@@ -93,6 +224,11 @@
     fetchJSON: fetchJSON,
     loadProgress: loadProgress,
     saveProgress: saveProgress,
+    setGrader: setGrader,
+    graderFor: graderFor,
+    syncDate: syncDate,
+    syncAll: syncAll,
+    isTeacher: isTeacher,
     seededShuffle: seededShuffle,
     formatDate: formatDate
   };

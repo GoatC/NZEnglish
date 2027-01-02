@@ -275,6 +275,28 @@
   }
 
   /* ---------- ② Scenarios ---------- */
+  // Optional box where Fish writes what she would say (saved + sent to the teacher).
+  function writeBox(i) {
+    var status = el('span', { class: 'write-status', 'aria-live': 'polite' });
+    var ta = el('textarea', {
+      class: 'write-input', rows: '4', maxlength: '4000',
+      placeholder: 'I\'d say… (用英文寫，寫幾句就好)',
+      'aria-label': '寫下你會怎麼說 Write what you would say',
+      oninput: function () {
+        var v = ta.value;
+        if (v.trim()) progress.sc[i] = v; else delete progress.sc[i];
+        NZ.saveProgress(date, progress, { delay: 2500 });
+        status.textContent = '已儲存 ✓ Saved';
+      }
+    });
+    ta.value = progress.sc[i] || '';
+    return el('div', { class: 'write' }, [
+      el('label', { class: 'write-label' }, ['✍️ 寫下你會怎麼說（選填）', el('span', { class: 'hint', text: ' Write what you\'d say — optional' })]),
+      ta,
+      status
+    ]);
+  }
+
   function renderScenarios(scenarios) {
     var cards = scenarios.map(function (s, i) {
       return el('article', { class: 'card scenario-card' }, [
@@ -288,6 +310,7 @@
           el('p', { class: 'think-label', text: '🤔 先想一想 Think about it' }),
           el('ul', null, (s.think_about || []).map(function (t) { return el('li', { text: t }); }))
         ]),
+        writeBox(i),
         el('details', { class: 'phrases' }, [
           el('summary', null, ['💬 參考說法 Useful phrases', el('span', { class: 'hint', text: '想好了再點開 · Tap to reveal' })]),
           el('ul', null, (s.useful_phrases || []).map(function (p) {
@@ -297,7 +320,7 @@
       ]);
     });
     return section('scenarios', '2', '情境預想', 'Scenarios',
-      '這區不用作答。想像自己就在那個場景：你會怎麼說？先自己想，想好再點開參考說法。上課時老師會隨機挑一個情境問你。',
+      '想像自己就在那個場景：你會怎麼說？可以用英文寫在框框裡（選填），寫好再點開參考說法比一比。上課時老師會隨機挑一個情境問你。',
       cards);
   }
 
@@ -356,7 +379,9 @@
   }
 
   /* ---------- Load ---------- */
+  var lessonIndex = [];
   NZ.fetchJSON('data/index.json').then(function (index) {
+    lessonIndex = index.slice();
     if (!date) {
       // No date given: open the newest lesson.
       index.sort(function (a, b) { return a.date < b.date ? 1 : -1; });
@@ -369,6 +394,8 @@
     return NZ.fetchJSON('data/' + entry.file);
   }).then(function (lesson) {
     progress = NZ.loadProgress(date);
+    NZ.setGrader(date, NZ.graderFor(lesson));
+    NZ.syncAll(lessonIndex);
     var d = NZ.formatDate(lesson.date);
     document.title = '第 ' + lesson.lesson + ' 堂 ' + lesson.title_zh + ' — Fish 紐西蘭生活英語';
     document.getElementById('lesson-meta').textContent =
